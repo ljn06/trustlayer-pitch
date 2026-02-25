@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && git init && git add docs/plans/2026-02-26-pitch-website-design.md && git commit -m \"$\\(cat <<'EOF'\nAdd pitch website design document\n\nApproved design for a 4-page investor pitch website \\(Home/Problem/Solution/About\\)\nfor the ZK trust verification dating platform product. Maximalism/Dopamine UI style,\nNext.js + Tailwind stack, all-English content.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && git config user.email \"ljn57594@gmail.com\" && git config user.name \"Keman Mei\" && git add docs/plans/2026-02-26-pitch-website-design.md && git commit -m \"$\\(cat <<'EOF'\nAdd pitch website design document\n\nApproved design for a 4-page investor pitch website \\(Home/Problem/Solution/About\\)\nfor the ZK trust verification dating platform product. Maximalism/Dopamine UI style,\nNext.js + Tailwind stack, all-English content.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && git add docs/plans/2026-02-26-pitch-website-implementation.md && git commit -m \"$\\(cat <<'EOF'\nAdd implementation plan for pitch website\n\n8-task plan covering scaffolding, UI components, layout, all 4 pages, and final polish.\nNext.js 15 + Tailwind CSS v4 + Maximalism/Dopamine design system.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack --yes 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npm install lucide-react class-variance-authority clsx tailwind-merge 2>&1)",
+      "Bash(mkdir -p \"/mnt/c/Users/wsljn/Desktop/vibe coding/src/app\" && mkdir -p \"/mnt/c/Users/wsljn/Desktop/vibe coding/src/lib\" && cp -r /tmp/nextjs-scaffold/src/app/* \"/mnt/c/Users/wsljn/Desktop/vibe coding/src/app/\" 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npm run build 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npx next build 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npx next build --no-turbopack 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npx next build --help 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npx next build --webpack 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && \"./node_modules/.bin/next\" build 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npm install 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && rm -rf node_modules && npm install 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && node node_modules/next/dist/bin/next build 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && timeout 15 node node_modules/next/dist/bin/next dev 2>&1 || true)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && git add .gitignore README.md eslint.config.mjs next.config.ts package-lock.json package.json postcss.config.mjs tsconfig.json public/ src/ 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && node -e \"require\\('lucide-react'\\); console.log\\('lucide-react OK'\\)\" 2>&1; node -e \"require\\('class-variance-authority'\\); console.log\\('cva OK'\\)\" 2>&1; node -e \"require\\('clsx'\\); console.log\\('clsx OK'\\)\" 2>&1; node -e \"require\\('tailwind-merge'\\); console.log\\('tw-merge OK'\\)\" 2>&1)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && npx next build 2>&1 | tail -20)",
+      "Bash(cd \"/mnt/c/Users/wsljn/Desktop/vibe coding\" && git add -A && git commit -m \"$\\(cat <<'EOF'\nfeat: scaffold Next.js project with Maximalism design tokens and utilities\n\n- Next.js 15 + Tailwind CSS v4 + TypeScript\n- Lucide React, CVA, clsx, tailwind-merge\n- Design tokens: 5 accent colors, dark mode foundation\n- CSS: 7 keyframe animations, 4 pattern overlays, 4 shadow utilities\n- Text shadow utilities \\(single/double/triple/mega\\)\n- Gradient text, reduced motion support\n- Google Fonts: Outfit \\(headings\\), DM Sans \\(body\\)\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
